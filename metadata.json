@@ -1,0 +1,6 @@
+{
+  "name": "Brainstorms Education",
+  "description": "Advanced Learning & Test Series Platform with AI Tutor, Smart Search, Dark Mode, and Comprehensive Exam Prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

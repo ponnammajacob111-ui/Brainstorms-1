@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Brainstorms" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#E87A14</item>
+        <item name="colorPrimaryDark">#BD3B28</item>
+        <item name="colorAccent">#E87A14</item>
+        <item name="android:statusBarColor">#BD3B28</item>
+        <item name="android:navigationBarColor">#1B2228</item>
+    </style>
+</resources>

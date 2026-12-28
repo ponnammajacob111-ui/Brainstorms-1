@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+html,
+body {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Blogger.com-style smooth hero background color cycling */
+@keyframes bloggerHeroCycle {
+  0%, 28% {
+    background-color: #367b8e;
+  }
+  33%, 61% {
+    background-color: #bd3b28;
+  }
+  66%, 94% {
+    background-color: #3e8372;
+  }
+  100% {
+    background-color: #367b8e;
+  }
+}
+
+.blogger-hero-cycle {
+  animation: bloggerHeroCycle 15s ease-in-out infinite;
+}
+
+@keyframes bloggerFloatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--tw-rotate, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--tw-rotate, 0deg));
+  }
+}
+
+.blogger-float {
+  animation: bloggerFloatSlow 6s ease-in-out infinite;
+}
+
+.blogger-float-delayed {
+  animation: bloggerFloatSlow 7.5s ease-in-out 1.2s infinite;
+}
+
+@keyframes bloggerBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+.blogger-chevron-bounce {
+  animation: bloggerBounce 2s ease-in-out infinite;
+}
+
+/* Scroll reveal transition classes */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hide scrollbars cleanly on horizontal tab strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

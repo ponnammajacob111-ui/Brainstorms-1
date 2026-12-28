@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Brainstorms Education",
+  "short_name": "Brainstorms",
+  "description": "Perform | Analyse | Improve — 1,615+ Exams, 84,868+ Practice Tests, AI Tutor & Analytics.",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education"],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "theme_color": "#e87a14",
+  "background_color": "#ffffff",
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
